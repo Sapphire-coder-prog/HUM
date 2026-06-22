@@ -1,0 +1,219 @@
+/*This file contains the css styling for the landing page*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family:'Inter',sans-serif;
+    background-color: #F0F8FF;
+    color:#2C3E50;
+    line-height:1.6;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color: inherit; /*check for var(color-ink-muted) too*/
+}
+ul,ol {
+    list-style: none;
+}
+img{
+    max-width:100%;
+    display:block;
+}
+
+.btn{
+    display:inline-block;
+    padding: 0.8rem, 1.8rem;
+    border-radius:999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-primary{
+    background: linear-gradient(135deg,#B7E3D8,#A4D8E1);
+    color: #2C3E50
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(48,137,141,0.35);   
+}
+.btn-ghost {
+    background:transparent;
+    color:#B7E3D8;
+    border: 1px solid rgba(244, 242, 248, 0.3);
+}
+.btn-ghost:hover {
+    box-shadow: rgba(244,242,248,0.08);
+}
+.btn-small {
+    padding: 0.5rem 1.3rem;
+    font-size: 0.85rem;
+    background:rgba(244, 242, 248, 0.08);
+    border: 1px solid rgba(244,242,248,0.2);
+}
+
+.site-header {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    z-index: 100;
+    padding: 1.2rem 2rem;
+    background: rgba(102, 107, 130, 0.7);
+    backdrop-filter: blur;
+}
+.nav-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+.logo {
+    font-family: 'Puritan', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+.nav-links {
+    display: flex;
+    gap: 2.2rem;
+}
+.nav-links a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+.nav-links a:hover {
+    opacity: 1;
+}
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 0 2rem;
+    margin:0 auto;
+    position:relative;
+}
+.hero-text {
+    flex:1;
+}
+.eyebrow {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color:#2C3E50;
+    margin-bottom: 1rem;
+}
+.hero-text h1 {
+    font-family: 'Puritan', serif;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+.hero-sub {
+    font-size:1.1rem;
+    color: rgba(244, 242, 248, 0.75);
+    max-width: 480px;
+    margin-bottom: 2.2rem;
+}
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.hero-visual {
+  flex: 1;
+  position: relative;
+  height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.blob {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #A4D8E1, #B7E3D8, #C9E7E2);
+  filter: blur(40px);
+  opacity: 0.85;
+  animation: pulse 4s ease-in-out infinite;}
+@keyframes pulse {
+    0% {
+    transform: scale(1);
+    }
+  50% {
+    transform: scale(1.15);
+    }
+  100% {
+    transform: scale(1);
+  }
+}
+.sounds {
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-heading .eyebrow {
+  display: block;
+  }
+
+.section-heading h2 {
+  font-family: 'Puritan', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+}
+
+.sound-track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  }
+
+.sound-card {
+  flex: 0 0 260px;
+  scroll-snap-align: start;
+  background: rgba(244, 242, 248, 0.05);
+  border: 1px solid rgba(244, 242, 248, 0.1);
+  border-radius: 18px;
+  padding: 2rem 1.6rem;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.sound-card:hover {
+  transform: translateY(-6px);
+  background: rgba(244, 242, 248, 0.08);
+}
+
+.sound-icon {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.sound-card h3 {
+  font-family: 'Puritan', serif;
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+}
+
+.sound-card p {
+  font-size: 0.92rem;
+  color: rgba(244, 242, 248, 0.7);
+}
